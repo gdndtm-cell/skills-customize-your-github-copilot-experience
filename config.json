@@ -65,6 +65,13 @@
       "description": "Build REST endpoints with FastAPI, Pydantic validation, and in-memory task data.",
       "path": "assignments/fastapi-rest-api",
       "dueDate": "2026-12-14"
+    },
+    {
+      "id": "consuming-rest-apis",
+      "title": "Consuming REST APIs with Python",
+      "description": "Use Python requests to retrieve JSON from a REST API and display task data.",
+      "path": "assignments/consuming-rest-apis",
+      "dueDate": "2026-12-14"
     }
   ]
 }
