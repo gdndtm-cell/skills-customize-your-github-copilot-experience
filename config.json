@@ -72,6 +72,13 @@
       "description": "Use Python requests to retrieve JSON from a REST API and display task data.",
       "path": "assignments/consuming-rest-apis",
       "dueDate": "2026-12-14"
+    },
+    {
+      "id": "handling-api-errors",
+      "title": "Handling API Responses and Errors",
+      "description": "Practice checking HTTP status codes and handling common request failures in a Python API client.",
+      "path": "assignments/handling-api-errors",
+      "dueDate": "2026-12-14"
     }
   ]
 }
