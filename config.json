@@ -58,6 +58,13 @@
           "type": "csv"
         }
       ]
+    },
+    {
+      "id": "fastapi-rest-api",
+      "title": "Building REST APIs with FastAPI",
+      "description": "Build REST endpoints with FastAPI, Pydantic validation, and in-memory task data.",
+      "path": "assignments/fastapi-rest-api",
+      "dueDate": "2026-12-14"
     }
   ]
 }
